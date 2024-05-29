@@ -1,6 +1,6 @@
 Aliases can be used to return objects with a different name than their field name. This is especially useful while fetching the same type of objects with different arguments in the same query.
 
-Example: First, fetch all books. Second, fetch the two top-rated books. Third, fetch the worst-rated books:
+Example: First, fetch all books. Second, fetch all books by Leo Tolstoy. Third, fetch all books by Anton Chekhov:
 
 ```graphql
 query booksByAuthorAliases {
