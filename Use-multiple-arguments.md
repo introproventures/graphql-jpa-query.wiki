@@ -20,7 +20,7 @@ For example, fetch a list of authors and only 2 of their published books that ar
 }
 ```
 
-```
+```json
 {
   "data": {
     "Authors": {
