@@ -4,7 +4,9 @@ For Example:
 
 ```graphql
 query {
-  Human(id: "1000") { name }
+  Author(id: 1) {
+    name
+  }
 }
 ```
 
@@ -13,8 +15,8 @@ Will return:
 ```json
 {
   "data": {
-    "Human": {
-      "name": "Luke Skywalker"
+    "Author": {
+      "name": "Leo Tolstoy"
     }
   }
 }
