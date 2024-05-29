@@ -24,4 +24,3 @@
 * [[Using Multiple Datasources]]
 * [[API Reference]]
 * [[Troubleshooting]]
-* [[Performance]]
