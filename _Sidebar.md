@@ -1,5 +1,6 @@
  [Home](https://github.com/introproventures/graphql-jpa-query/wiki)
 * [[Getting Started]]
+* [[How It Works]]
 * [[Schema]]
   * [[Schema Basics]]
   * [[Using Annotations]]
