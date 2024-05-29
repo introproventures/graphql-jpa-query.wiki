@@ -4,7 +4,7 @@ For Example:
 
 ```graphql
 query {
-  Humans {
+  Authors {
     select {
       name
     }
@@ -17,22 +17,16 @@ Will return:
 ```json
 {
   "data": {
-    "Humans": {
+    "Authors": {
       "select": [
         {
-          "name": "Luke Skywalker"
+          "name": "Leo Tolstoy"
         },
         {
-          "name": "Darth Vader"
+          "name": "Anton Chekhov"
         },
         {
-          "name": "Han Solo"
-        },
-        {
-          "name": "Leia Organa"
-        },
-        {
-          "name": "Wilhuff Tarkin"
+          "name": "Igor Dianov"
         }
       ]
     }
