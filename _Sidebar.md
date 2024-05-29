@@ -4,6 +4,7 @@
 * [[Schema]]
   * [[Schema Basics]]
   * [[Using Annotations]]
+  * [[Type Safe Arguments]]
   * [[Relationships]]
   * [[Java Type Mappings]]
 * [[Queries]]
