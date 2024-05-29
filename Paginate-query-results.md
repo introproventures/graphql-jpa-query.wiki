@@ -16,7 +16,7 @@ This allows you to query for the "Page" version of any Entity, and return page m
 }
 ```
 
-```
+```json
 {
   "data": {
     "Books": {
