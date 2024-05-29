@@ -8,7 +8,6 @@
   * [[Java Type Mappings]]
 * [[Queries]]
 * [[Using Multiple Datasources]]
-* [[How It Works]]
 * [[API Reference]]
 * [[Troubleshooting]]
 * [[Performance]]
