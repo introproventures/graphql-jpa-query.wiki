@@ -8,7 +8,7 @@ The GraphQL JPA Query is a performance oriented GraphQL engine that gives you in
   </dependency>
 ```
 
-And use `@EnableGraphQLJpaQuerySchema` annotation to specify JPA entity classes/base package names to include into the generate GraphQL schema:
+And use `@EnableGraphQLJpaQuerySchema` annotation to specify JPA entity classes/base package names to include into the generated GraphQL schema:
 
 ```java
 @SpringBootApplication
