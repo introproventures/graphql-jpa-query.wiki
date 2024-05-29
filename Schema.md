@@ -4,7 +4,8 @@ The GraphQL JPA Query engine lets you do anything you would usually do with JPA 
 
 See: 
 
-* Schema Basics
-* Using Annotations
-* Relationships
-* Java Type Mappings
+* [Schema Basics](https://github.com/introproventures/graphql-jpa-query/wiki/Schema-Basics)
+* [Using Annotations](https://github.com/introproventures/graphql-jpa-query/wiki/Using-Annotations)
+* [Type Safe Arguments](https://github.com/introproventures/graphql-jpa-query/wiki/Type-Safe-Arguments)
+* [Relationships](https://github.com/introproventures/graphql-jpa-query/wiki/Relationships)
+* [Java Type Mappings](https://github.com/introproventures/graphql-jpa-query/wiki/Java-Type-Mappings)
