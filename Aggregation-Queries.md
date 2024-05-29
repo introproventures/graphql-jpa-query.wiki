@@ -28,3 +28,44 @@ The currently supported aggregation functions are count. Aggregation support for
 }
 ```
 
+## Fetch aggregated data on nested objects
+
+```graphql
+{
+  Books {
+    aggregate {
+      count
+      by {
+        author {
+          by(field: name)
+          count
+        }
+      }
+    }
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "Books": {
+      "aggregate": {
+        "count": 5,
+        "by": {
+          "author": [
+            {
+              "by": "Anton Chekhov",
+              "count": 3
+            },
+            {
+              "by": "Leo Tolstoy",
+              "count": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+```
