@@ -27,5 +27,29 @@ public class Book {
 
 ```
 
+The generated query schema will add nested query fields on Books and Authors query types to map JPA ORM relationships:
 
+```graphql
+
+query {
+  Books {
+    select {
+      id
+      title
+      author {
+        name
+      }
+    }
+  }
+  Authors {
+    select {
+      id
+      name
+      books {
+        title
+      }
+    }
+  }
+}
+```
 
