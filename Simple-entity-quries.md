@@ -1,17 +1,21 @@
-You can fetch a single node or multiple nodes of the same type using a simple object query.
+You can fetch a single node using a simple object query.
 
 For Example:
 
 ```graphql
 query {
-  Human(id: 1) { name }
+  Human(id: "1000") { name }
 }
 ```
 
 Will return:
 
-```
-Human: {
-  name: "Luke Skywalker"
+```json
+{
+  "data": {
+    "Human": {
+      "name": "Luke Skywalker"
+    }
+  }
 }
 ```
